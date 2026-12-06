@@ -14,15 +14,18 @@
 </p>
 
 > [!TIP]
-> **Crowdfunding auf Startnext: 6. Dezember 2026 bis 31. Januar 2027.**
-> Für die rechtliche Prüfung, die Marke und die App-Store-Konten – Alles oder Nichts, Ziel 2.500 €.
+> **Das Crowdfunding läuft – auf Startnext bis 31. Januar 2027.**
+> Für die rechtliche Prüfung, die Marke und die App-Store-Konten – Alles oder Nichts, Ziel 2.500 €, dabei ab 5 €.
 > 👉 [startnext.com/heftpilot](https://www.startnext.com/heftpilot)
+>
+> *The crowdfunding is running on Startnext until 31 January 2027 – all or nothing, goal €2,500.*
 
 ---
 
-Eltern fotografieren die Hefteinträge, eine KI schreibt sie ab, ein Elternteil
-der Klasse prüft und gibt frei – und die Kinder üben in der App genau das, was
-im eigenen Heft steht: Karteikarten, Lückentexte, Vokabeln, auch zum Anhören.
+Die Kinder üben in der App genau das, was im eigenen Heft steht: Karteikarten,
+Lückentexte, Vokabeln, auch zum Anhören. Damit das geht, fotografieren Eltern
+die Hefteinträge, eine KI schreibt sie ab, ein Elternteil der Klasse prüft und
+gibt frei.
 
 - **Open Source** – App unter Apache-2.0, Server unter AGPL-3.0
 - **Ohne Werbung, ohne Daten der Kinder** – Kinder brauchen kein Konto, der Lernstand bleibt auf dem Gerät
