@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/heftpilot/heftpilot/main/assets/icon/icon.png" width="120" alt="Heftpilot">
+  <img src="https://raw.githubusercontent.com/heftpilot/.github/main/profile/bilder/banner.jpg" width="100%" alt="Ein Hefteintrag über die Klimazonen, daneben die App; ein Papierflieger fliegt vom Heft ins Handy">
 </p>
 
 <h1 align="center">Heftpilot</h1>
@@ -16,10 +16,10 @@
 
 > [!TIP]
 > **Das Crowdfunding läuft – auf Startnext bis 31. Januar 2027.**
-> Für die rechtliche Prüfung, die Marke und die App-Store-Konten – Alles oder Nichts, Ziel 2.500 €, dabei ab 5 €.
+> Für die rechtliche Prüfung, die Marke und die App-Store-Konten. Ziel 2.500 €, dabei ab 5 €. Wird es nicht erreicht, gibt es das Geld zurück.
 > 👉 [startnext.com/heftpilot](https://www.startnext.com/heftpilot)
 >
-> *The crowdfunding is running on Startnext until 31 January 2027 – all or nothing, goal €2,500.*
+> *The crowdfunding is running on Startnext until 31 January 2027. Goal €2,500; if it is not reached, everyone gets their money back.*
 
 ---
 
@@ -28,11 +28,16 @@ Runden: Karteikarten, Lückentexte, Vokabeln, auch zum Anhören. Damit das
 geht, fotografieren Eltern die Hefteinträge (mehrere in der Klasse teilen sich
 das), eine KI schreibt sie ab, ein Moderator der Klasse prüft und gibt frei.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/heftpilot/.github/main/profile/bilder/vom-heft-zur-uebung.jpg" width="720" alt="Vom Heft zur Übung in drei Schritten: fotografieren, prüfen, üben">
+</p>
+
 - **Open Source** – App unter Apache-2.0, Server unter AGPL-3.0
 - **Ohne Werbung, ohne Tracking, ohne Daten der Kinder** – nur Lernstoff; Kinder brauchen kein Konto, der Lernstand bleibt auf dem Gerät
 - **Kinder prüfen die KI** – sie lernen, KI-Ergebnisse mit dem eigenen Heft zu vergleichen, statt ihnen zu glauben
 - **Vier-Augen-Prinzip** – jede KI-Abschrift prüft ein Mensch, bevor sie in die App kommt
 - **Das Heft bleibt das Original** – die App ersetzt es nicht, sie übt damit
+- **Fotos im Browser oder per WhatsApp** – WhatsApp ist freiwillig, die Fotos laufen dabei über Meta
 - **Im Einsatz** seit Herbst 2026 in einer 5. Klasse in München
 - **App** für iPhone und iPad im [App Store](https://apps.apple.com/de/app/heftpilot/id6818871353), für Android [direkt von heftpilot.de](https://www.heftpilot.de/app/android/) (Google Play folgt); mit Demo-Klasse zum Ausprobieren
 
@@ -46,6 +51,10 @@ Unsere Kinder wachsen mit KI auf. Sie sollen früh lernen, ihr nicht alles zu
 glauben. Deshalb gilt bei Heftpilot: **Das Heft ist das Original.** Die KI
 liefert nur eine Abschrift, und die kann Fehler haben. **Das Kind ist der
 Prüfer.**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/heftpilot/.github/main/profile/bilder/kinder-pruefen-die-ki.jpg" width="720" alt="Im Heft stehen 30 Jahre, die KI hat 3 Jahre abgetippt: Das Heft gilt">
+</p>
 
 **Das geht schon:**
 
@@ -73,6 +82,14 @@ contain mistakes, and the child is the one who checks it. Available today: a
 "something is wrong here" button after an answer and optional hidden AI mistakes
 that children find with their own exercise book (parents switch them on).
 Children never chat with the AI. Ideas are welcome as an issue.*
+
+### Die App wächst mit · *The app grows with the child*
+
+Verspielt für Jüngere, sachlich für Ältere – der Lernstoff ist derselbe.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/heftpilot/.github/main/profile/bilder/app-waechst-mit.jpg" width="720" alt="Die Startseite der App in der verspielten und in der sachlichen Ansicht">
+</p>
 
 ### Repositories
 
